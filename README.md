@@ -27,7 +27,6 @@ Download the latest version from the **Releases** page:
 
 👉 https://github.com/offcharts-jm/PDF-Data-Extractor/releases
 
-*(Replace `YOUR_USERNAME` with your GitHub username.)*
 
 ---
 
