@@ -45,11 +45,17 @@ Download the latest version from the **Releases** page:
 PDF-Data-Extractor/
 
 │
+
 ├── app.py
+
 ├── README.md
+
 │
+
 ├── dist/
+
 │   ├── app.exe
+
 │   └── app/        # Required DLLs and dependencies
 
 ---
